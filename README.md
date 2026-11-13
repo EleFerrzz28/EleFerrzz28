@@ -13,6 +13,7 @@ University of Bologna (2023–2026) | Final Grade: 105/110
 
 #### 🚀 Recent Projects
 - Selfie, a web app for handling a student life: https://github.com/EleFerrzz28/Selfie---2024-2025
+- ParkMate, an android app designed to support users in managing their vehicle parking activities: https://github.com/Thia-19/ParkMate
 - BioSynth, a translator of plant bioimpedance into music, with IoT integration: https://github.com/EleFerrzz28/BioSynth
 - MultiPandOS, the implementation of a multi-processor operating system: https://github.com/EleFerrzz28/MultiPandOS---2024-2025
 
