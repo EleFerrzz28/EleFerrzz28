@@ -1,5 +1,5 @@
 ## Hi 🥠
-My name is Eleonora, and I am currently seeking an internship opportunity or a first job in software development and IT systems management to apply my academic skills, contribute to real-world projects, and grow professionally under the guidance of senior developers.
+My name is Eleonora, and I am currently seeking a first job in software development and IT systems management to apply my academic skills, contribute to real-world projects, and grow professionally under the guidance of senior developers.
 
 #### 📚 Instruction & education
 
@@ -43,6 +43,8 @@ University of Bologna (2023–2026) | Final Grade: 105/110
 
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-%234285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white)
 
 **Databases**
 
@@ -53,7 +55,7 @@ University of Bologna (2023–2026) | Final Grade: 105/110
 ![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=vsc&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-%233DDC84.svg?style=for-the-badge&logo=androidstudio&logoColor=white)
 ![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-%2300979D.svg?style=for-the-badge&logo=arduino&logoColor=white)
-![CLion](https://img.shields.io/badge/CLion-%23000000.svg?style=for-the-badge&logo=clion&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-%2327282C.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
 
 **Artificial Intelligence and Bots**
 
